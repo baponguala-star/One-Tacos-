@@ -1,0 +1,6 @@
+{
+  "name": "One Tacos",
+  "description": "An interactive digital menu and order management app for One Tacos restaurant, supporting QR table tracking & direct Firebase Realtime Database order integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
